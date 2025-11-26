@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../imagens/tela\ de\ fundo.png);
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
